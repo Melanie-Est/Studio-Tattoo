@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-labelledby="title desc">
+<title id="title">Símbolo geométrico de amatista</title><desc id="desc">Gema facetada violeta usada como símbolo de Black Amethyst.</desc>
+<path d="M120 12 L210 78 L181 224 L120 268 L59 224 L30 78Z" fill="#24142e" stroke="#b99acf" stroke-width="5"/>
+<path d="M30 78 L92 80 L120 12 L148 80 L210 78 M59 224 L92 80 L120 268 L148 80 L181 224 M92 80 L148 80 L181 224 L59 224Z" fill="none" stroke="#75449a" stroke-width="4"/>
+<path d="M120 12 L92 80 L120 268 L148 80Z" fill="#75449a" opacity=".55"/>
+<path d="M30 78 L92 80 L59 224Z M210 78 L148 80 L181 224Z" fill="#b99acf" opacity=".22"/>
+</svg>

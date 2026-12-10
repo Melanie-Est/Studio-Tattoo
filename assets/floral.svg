@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+<title id="title">Diseño floral de bajo detalle</title><desc id="desc">Ilustración de una flor de líneas finas con hojas y pequeños puntos.</desc>
+<rect width="800" height="800" rx="28" fill="#f0ebf2"/>
+<g fill="none" stroke="#24142e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M400 696 C397 570 410 470 398 340 C390 255 408 190 400 115"/>
+ <path d="M402 520 C335 472 276 474 221 508 C254 562 329 577 402 520Z"/>
+ <path d="M402 520 C334 497 278 500 238 520 M397 523 C350 529 305 548 275 561" stroke-width="4"/>
+ <path d="M399 428 C463 382 522 385 575 423 C543 476 469 484 399 428Z"/>
+ <path d="M402 429 C460 409 512 411 557 430 M405 435 C455 442 498 457 527 469" stroke-width="4"/>
+ <path d="M400 300 C335 271 314 218 344 173 C382 189 400 226 400 300Z"/>
+ <path d="M400 300 C464 266 482 215 451 173 C414 190 399 229 400 300Z"/>
+ <path d="M400 300 C352 248 357 183 400 145 C443 183 447 246 400 300Z"/>
+ <path d="M400 300 C334 303 291 266 291 224 C339 212 379 242 400 300Z"/>
+ <path d="M400 300 C466 303 509 266 509 224 C461 212 421 242 400 300Z"/>
+ <circle cx="400" cy="286" r="24" fill="#75449a" stroke="#24142e" stroke-width="6"/>
+ <path d="M370 696 C389 682 413 682 431 696" stroke-width="5"/>
+</g>
+<g fill="#75449a"><circle cx="322" cy="118" r="7"/><circle cx="477" cy="116" r="7"/><circle cx="560" cy="340" r="5"/><circle cx="240" cy="357" r="5"/></g>
+<text x="400" y="755" text-anchor="middle" fill="#75449a" font-family="Arial,sans-serif" font-size="19" letter-spacing="7">FLORAL / FINE LINE</text>
+</svg>

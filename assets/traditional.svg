@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+<title id="title">Diseño tradicional de daga y rosa</title><desc id="desc">Ilustración estilo tatuaje tradicional de una daga atravesando una rosa.</desc>
+<rect width="800" height="800" rx="28" fill="#f0ebf2"/>
+<g stroke="#24142e" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M400 110 L447 360 L400 445 L353 360Z" fill="#f0ebf2" stroke-width="9"/>
+ <path d="M400 110 L400 445 M370 366 L430 366" fill="none" stroke="#75449a" stroke-width="6"/>
+ <path d="M340 351 L460 351 L485 400 L315 400Z" fill="#75449a" stroke-width="8"/>
+ <path d="M370 400 L430 400 L420 525 L380 525Z" fill="#24142e" stroke-width="8"/>
+ <path d="M380 525 L420 525 L400 592Z" fill="#75449a" stroke-width="7"/>
+ <g fill="#f0ebf2" stroke-width="8">
+  <path d="M400 286 C354 240 304 255 300 302 C257 293 233 337 260 368 C218 390 239 444 285 445 C280 492 335 512 365 477 C389 515 444 499 449 457 C496 469 525 420 491 389 C522 351 488 309 448 318 C441 273 390 254 400 286Z"/>
+ </g>
+ <g fill="none" stroke="#75449a" stroke-width="6">
+  <path d="M400 297 C370 335 355 356 400 389 C445 356 430 335 400 297Z"/>
+  <path d="M300 332 C345 340 365 356 400 389 M500 332 C455 340 435 356 400 389 M280 425 C335 420 365 408 400 389 M520 425 C465 420 435 408 400 389"/>
+  <path d="M400 480 C375 530 330 570 270 596 M400 480 C425 530 470 570 530 596"/>
+  <path d="M298 581 C250 543 219 558 209 603 C250 619 281 612 298 581Z M502 581 C550 543 581 558 591 603 C550 619 519 612 502 581Z"/>
+ </g>
+</g>
+<text x="400" y="755" text-anchor="middle" fill="#75449a" font-family="Arial,sans-serif" font-size="19" letter-spacing="7">TRADITIONAL / FLASH</text>
+</svg>

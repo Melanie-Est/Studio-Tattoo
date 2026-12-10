@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+<title id="title">Diseño de animal de alto detalle</title><desc id="desc">Cabeza de zorro ilustrada con líneas oscuras, trazos y detalles violetas.</desc>
+<rect width="800" height="800" rx="28" fill="#f0ebf2"/>
+<g fill="none" stroke="#24142e" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M257 190 L175 92 L185 330 C194 468 276 575 400 630 C524 575 606 468 615 330 L625 92 L543 190" stroke-width="9"/>
+ <path d="M257 190 L303 289 L400 250 L497 289 L543 190" stroke-width="7"/>
+ <path d="M185 147 L257 224 M615 147 L543 224" stroke="#75449a" stroke-width="8"/>
+ <path d="M257 190 C276 265 302 318 350 357 C313 393 282 446 283 510 C330 568 364 599 400 630 C436 599 470 568 517 510 C518 446 487 393 450 357 C498 318 524 265 543 190" stroke-width="8"/>
+ <path d="M303 354 C336 329 367 336 382 370 M497 354 C464 329 433 336 418 370" stroke-width="8"/>
+ <path d="M319 386 C344 366 365 370 381 392 M481 386 C456 366 435 370 419 392" stroke-width="5"/>
+ <path d="M400 405 L364 457 L400 482 L436 457Z" fill="#75449a" stroke-width="5"/>
+ <path d="M364 457 C370 495 387 512 400 512 C413 512 430 495 436 457 M400 482 V512" stroke-width="5"/>
+ <path d="M287 442 L222 427 M285 466 L213 471 M513 442 L578 427 M515 466 L587 471" stroke-width="4"/>
+ <path d="M344 530 C372 548 428 548 456 530" stroke-width="5"/>
+</g>
+<g fill="#75449a"><circle cx="348" cy="389" r="8"/><circle cx="452" cy="389" r="8"/><path d="M400 105 l12 25 -12 25 -12 -25Z"/></g>
+<g fill="none" stroke="#75449a" stroke-width="3"><path d="M145 330 Q115 380 150 430 M655 330 Q685 380 650 430"/><path d="M350 690 L400 720 L450 690"/></g>
+<text x="400" y="755" text-anchor="middle" fill="#75449a" font-family="Arial,sans-serif" font-size="19" letter-spacing="7">WILDLIFE / BLACKWORK</text>
+</svg>

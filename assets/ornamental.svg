@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+<title id="title">Diseño ornamental de detalle intermedio</title><desc id="desc">Composición simétrica ornamental inspirada en mandalas y filigranas.</desc>
+<rect width="800" height="800" rx="28" fill="#f0ebf2"/>
+<g transform="translate(400 375)" fill="none" stroke="#24142e" stroke-linecap="round" stroke-linejoin="round">
+ <circle r="205" stroke-width="5"/><circle r="174" stroke-width="3" stroke="#75449a"/><circle r="115" stroke-width="4"/>
+ <g stroke-width="6">
+  <path d="M0 -205 C-52 -162 -57 -108 0 -72 C57 -108 52 -162 0 -205Z"/>
+  <path d="M0 205 C-52 162 -57 108 0 72 C57 108 52 162 0 205Z"/>
+  <path d="M-205 0 C-162 -52 -108 -57 -72 0 C-108 57 -162 52 -205 0Z"/>
+  <path d="M205 0 C162 -52 108 -57 72 0 C108 57 162 52 205 0Z"/>
+ </g>
+ <g transform="rotate(45)" stroke-width="4">
+  <path d="M0 -188 C-38 -150 -40 -112 0 -82 C40 -112 38 -150 0 -188Z"/>
+  <path d="M0 188 C-38 150 -40 112 0 82 C40 112 38 150 0 188Z"/>
+  <path d="M-188 0 C-150 -38 -112 -40 -82 0 C-112 40 -150 38 -188 0Z"/>
+  <path d="M188 0 C150 -38 112 -40 82 0 C112 40 150 38 188 0Z"/>
+ </g>
+ <g stroke-width="3" stroke="#75449a">
+  <path d="M0 -115 C-28 -76 -24 -37 0 0 C24 -37 28 -76 0 -115Z"/>
+  <path d="M0 115 C-28 76 -24 37 0 0 C24 37 28 76 0 115Z"/>
+  <path d="M-115 0 C-76 -28 -37 -24 0 0 C-37 24 -76 28 -115 0Z"/>
+  <path d="M115 0 C76 -28 37 -24 0 0 C37 24 76 28 115 0Z"/>
+ </g>
+ <circle r="38" fill="#75449a" stroke-width="4"/><circle r="15" fill="#f0ebf2" stroke-width="3"/>
+</g>
+<text x="400" y="755" text-anchor="middle" fill="#75449a" font-family="Arial,sans-serif" font-size="19" letter-spacing="7">ORNAMENTAL / MANDALA</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+<title id="title">Diseño de personaje original estilo anime</title><desc id="desc">Retrato original de una figura de fantasía estilo manga, con cabello sombreado y detalles finos.</desc>
+<rect width="800" height="800" rx="28" fill="#f0ebf2"/>
+<g stroke="#24142e" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M238 284 C201 170 287 86 397 102 C529 87 607 179 571 326 L545 525 L400 666 L253 522Z" fill="#24142e" stroke-width="8"/>
+ <path d="M270 290 C282 194 337 155 401 159 C481 152 533 211 542 301 L518 475 C496 563 450 611 400 615 C350 611 304 563 282 475Z" fill="#f0ebf2" stroke-width="8"/>
+ <path d="M238 287 C299 275 331 229 349 177 C380 225 414 250 465 260 C492 220 514 195 557 187 C536 285 510 324 478 350 C429 318 388 302 345 308 C310 312 273 303 238 287Z" fill="#75449a" stroke-width="7"/>
+ <path d="M250 281 C299 264 330 233 352 179 M353 291 C380 266 392 239 395 190 M474 320 C511 286 532 245 548 191" fill="none" stroke="#f0ebf2" stroke-width="5"/>
+ <path d="M294 377 C326 346 366 347 389 376 C367 405 325 412 294 377Z" fill="#f0ebf2" stroke-width="6"/>
+ <path d="M410 376 C433 347 474 346 506 377 C475 412 433 405 410 376Z" fill="#f0ebf2" stroke-width="6"/>
+ <ellipse cx="344" cy="378" rx="12" ry="19" fill="#75449a" stroke="none"/><ellipse cx="456" cy="378" rx="12" ry="19" fill="#75449a" stroke="none"/>
+ <path d="M294 367 L268 348 M506 367 L532 348 M309 423 L378 426 M422 426 L491 423" fill="none" stroke-width="5"/>
+ <path d="M400 405 L386 470 L400 478 L414 470Z" fill="none" stroke-width="5"/>
+ <path d="M356 514 Q400 535 444 514" fill="none" stroke-width="6"/>
+ <path d="M319 558 C351 583 448 583 481 558" fill="none" stroke="#75449a" stroke-width="7"/>
+ <path d="M276 484 L244 552 L293 533 M524 484 L556 552 L507 533" fill="none" stroke-width="7"/>
+</g>
+<g fill="none" stroke="#75449a" stroke-width="4"><path d="M175 250 L213 270 L190 305 M625 250 L587 270 L610 305"/><path d="M320 650 Q400 700 480 650"/></g>
+<text x="400" y="755" text-anchor="middle" fill="#75449a" font-family="Arial,sans-serif" font-size="19" letter-spacing="7">ORIGINAL MANGA / DETAIL</text>
+</svg>
