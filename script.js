@@ -1,12 +1,6 @@
-/*
-  BLACK AMETHYST TATTOO STUDIO
-  Cotizador académico realizado con JavaScript.
-  Los nombres de variables y funciones están en español para facilitar el estudio.
-  Los nombres de métodos propios de JavaScript, como getElementById y addEventListener,
-  se mantienen en inglés porque forman parte del lenguaje y del navegador.
-*/
 
-// Catálogo: cada clave (floral, anime, etc.) coincide con los valores del HTML.
+
+// Catálogo: cada clave (floral, anime, etc.)
 const disenos = {
   floral: {
     nombre: "Botanical bloom",
@@ -139,6 +133,8 @@ function obtenerPrecioBase(complejidad, medida, precioCatalogo = null) {
   const multiplicador = multiplicadoresPorTamano[categoriaTamano]; // Obtiene el multiplicador de esa categoría.
   return precioInicial * multiplicador; // Devuelve el precio base ajustado por tamaño.
 }
+
+
 
 // Reúne en una lista todos los recargos que eligió el usuario.
 function obtenerRecargos() {
